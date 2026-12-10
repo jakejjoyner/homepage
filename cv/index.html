@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jake Joyner — CV</title>
-  <meta name="description" content="Co-founder of AILedger, PBC; backend and infrastructure engineer; Math-CS at UC San Diego." />
+  <meta name="description" content="Math-CS at UC San Diego. Systems and test software, Linux kernel contributor, FAA Part 107 pilot with an FPV racing and build background." />
 
   <!-- Open Graph -->
   <meta property="og:type" content="profile" />
   <meta property="og:title" content="Jake Joyner — CV" />
-  <meta property="og:description" content="Co-founder of AILedger, PBC; backend and infrastructure engineer; Math-CS at UC San Diego." />
+  <meta property="og:description" content="Math-CS at UC San Diego. Systems and test software, Linux kernel contributor, FAA Part 107 pilot with an FPV racing and build background." />
   <meta property="og:url" content="https://jakejoyner.com/cv/" />
   <meta name="color-scheme" content="light dark" />
   <script defer src="/math.js"></script>
@@ -22,39 +22,66 @@
         Los Angeles, CA &middot;
         <a href="mailto:jake@jakejoyner.com">jake@jakejoyner.com</a> &middot;
         <a href="https://github.com/jakejjoyner">github.com/jakejjoyner</a> &middot;
-        <a href="https://www.linkedin.com/in/jake-joyner">linkedin.com/in/jake-joyner</a> &middot;
-        <a href="https://ailedger.dev">ailedger.dev</a>
+        <a href="https://www.linkedin.com/in/jake-joyner">linkedin.com/in/jake-joyner</a>
       </p>
     </header>
 
     <p>
-      Co-founder and founding engineer of AILedger, PBC, and maintainer of the aDNA Network. Backend, infrastructure and security engineering: tamper-evident records, cryptographic provenance, identity, and the evaluation of code written by AI coding agents. Math-CS undergraduate at UC San Diego.
+      Mathematics-Computer Science student at UC San Diego (B.S. summer 2027) who builds systems and test software and is at home in the field with flight hardware. Designed and built a production logging platform end to end, has a fix accepted into the Linux kernel, grew up in drone race operations as a pilot, builder and event crew, and flew commercially under FAA Part 107. Looking for software, flight test and field test roles on autonomous and unmanned systems, full-time from September 2027.
     </p>
 
     <section>
-      <h2>Selected Work</h2>
+      <h2>Education</h2>
+
+      <div>
+        <h3>University of California, San Diego</h3>
+        <p><small>September 2025 – present &middot; B.S. Mathematics-Computer Science, expected summer 2027</small></p>
+        <div>
+          James R. Bunch Mathematics Endowed Scholar (2026–27) &middot; Provost Honors (Fall 2025) &middot; IEEE-Eta Kappa Nu (HKN) honor society, induction pending<br />
+          Coursework: abstract algebra, combinatorics, extremal graph theory, optimization.
+        </div>
+      </div>
+
+      <div>
+        <h3>Santa Monica College</h3>
+        <p><small>February 2023 – June 2025</small></p>
+        <div>
+          Computer Science &middot; 3.9 GPA &middot; Scholars Program &middot; Dean's List<br />
+          Coursework: data structures in C++, operating systems, assembly, digital logic, C programming.
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Software and Systems Engineering</h2>
 
       <div>
         <h3>AILedger, PBC — Co-Founder and Founding Engineer</h3>
-        <p><small>March 2026 – present &middot; with Stanley Bishop &middot; <a href="https://ailedger.dev">ailedger.dev</a> &middot; <a href="https://github.com/ailedger-dev/ailedger">github.com/ailedger-dev/ailedger</a></small></p>
+        <p><small>March 2026 – present &middot; <a href="https://ailedger.dev">ailedger.dev</a> &middot; <a href="https://github.com/ailedger-dev/ailedger">github.com/ailedger-dev/ailedger</a></small></p>
         <div>
           Audit substrate for AI-influenced decisions, built for Federal Rule of Evidence 707 and EU AI Act Articles 12, 19 and 26. Open source (AGPLv3; detection layer Apache-2.0).
           <ul>
-            <li>Designed and built the codebase (about 41k lines of TypeScript and Python): Cloudflare Workers edge proxy, hash-chained PostgreSQL ledger with trigger-enforced integrity, TypeScript SDK, Python CLI, React dashboard; about 360 tests; CI enforces RFC 8785 canonicalization parity across languages</li>
-            <li>Run the company's self-hosted platform: Keycloak passkey single sign-on, Forgejo and CI, OpenBao secrets with an SSH certificate authority, mesh networking, and a tamper-evident operational record (Ed25519 signatures, RFC 6962 signed tree heads, public verifier at verify.ailedger.dev)</li>
-            <li>Reviewed and merged 3,900+ commits across 80+ repositories in 2026, most authored by LLM coding agents working from my specifications</li>
+            <li>Designed and built a tamper-evident event logging platform (about 41,000 lines of TypeScript and Python): an edge proxy, a hash-chained PostgreSQL ledger with integrity enforced by database triggers, and a buffered drain that closed a crash-mid-request data-loss gap; about 360 automated tests</li>
+            <li>Turned the record's threat model into 22 automated daily integrity checks that open an alarm when a check fails, and ran a zero-data-loss production database upgrade with checksums and row counts verified before and after</li>
           </ul>
         </div>
       </div>
 
       <div>
-        <h3>aDNA Network — Maintainer and Org Admin</h3>
-        <p><small>July 2026 – present &middot; <a href="https://adna.network">adna.network</a></small></p>
+        <h3>Linux kernel — Contributor, dm-verity (device-mapper)</h3>
+        <p><small>November 2026 – December 2026</small></p>
         <div>
-          Open standard and reference vaults for aDNA (Agentic DNA), a knowledge-graph architecture shared by people and AI agents.
+          Fixed an undefined shift and an integer overflow in dm-verity's hash tree sizing, a bug reported by the syzbot fuzzer; reproduced and tested it in QEMU. Accepted by the device-mapper maintainer and tagged for the stable kernels.
+        </div>
+      </div>
+
+      <div>
+        <h3>Independent engineering</h3>
+        <p><small>2024 – present</small></p>
+        <div>
           <ul>
-            <li>Designed and shipped the cross-platform node installer and enrollment system: 25 signed releases across six channels, a Cloudflare Worker enrollment queue that holds no signing keys, and a stdlib RFC 8032 signature verifier</li>
-            <li>Wrote the network's trust-tier threat model (ADR-022) and deployed fleet secrets on OpenBao</li>
+            <li>Built capture and ingestion pipelines that run unattended as systemd services across a laptop, a server and a Raspberry Pi, including a video pipeline (ffmpeg frame extraction, whisper transcription, automated publish) that has processed 199 videos on a 10-minute cycle</li>
+            <li>Built a voice-to-action pipeline (13.9k lines of Python) that writes a hash-chained ledger of 2,089 events, with a kill switch, per-action daily caps and a circuit breaker</li>
           </ul>
         </div>
       </div>
@@ -63,14 +90,62 @@
         <h3>skillrt — Rust, published</h3>
         <p><small><a href="https://crates.io/crates/skillrt">crates.io/crates/skillrt</a></small></p>
         <div>
-          Built and shipped skillrt to crates.io: a Rust runtime and spec for executable markdown skills consumed by AI agents. We dogfood 46 skills internally, and skillrt lets any agent run portable markdown-defined capabilities without bespoke per-agent tooling.
+          Built and shipped skillrt to crates.io: a Rust runtime and spec for executable markdown skills consumed by AI agents.
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Flight and Field Experience</h2>
+
+      <div>
+        <h3>FAA certificates</h3>
+        <div>
+          Remote Pilot (Part 107), issued May 2023, current &middot; Student Pilot, issued December 2020, 13 flight hours logged<br />
+          Flight currency: limited flight time recently; I would want refresher stick time before flying test platforms.
         </div>
       </div>
 
+      <div>
+        <h3>Fly Abstract — Founder and Pilot</h3>
+        <p><small>April 2023 – December 2024 &middot; Los Angeles, CA</small></p>
+        <div>
+          Founded and ran a Part 107 commercial drone video business with paying real-estate clients.
+        </div>
+      </div>
+
+      <div>
+        <h3>FPV racing — Pilot, Builder and Event Crew</h3>
+        <p><small>2016 – 2022 &middot; MultiGP-affiliated</small></p>
+        <div>
+          <ul>
+            <li>Started racing in 2016 on a self-built quad and went on to podium finishes; sponsored by SpideyTek</li>
+            <li>Built, tuned and repeatedly rebuilt around ten race quads from components in Betaflight, with BLHeli ESC firmware and OpenTX radios: PID and filter tuning, failsafe configuration, and Blackbox flight-log analysis</li>
+            <li>Race-day operations crew: helped set up tracks and run MultiGP-affiliated race days across Southern California</li>
+            <li>Flight-tested prototype frames for FPVCycle (Bob Roogi, KababFPV)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div>
+        <h3>NASA Community College Aerospace Scholars — Computer Engineer</h3>
+        <p><small>December 2024 – April 2025</small></p>
+        <div>
+          Responsible for computer systems on a 10-person Mars-mission-simulation team that presented to NASA engineers.
+        </div>
+      </div>
     </section>
 
     <section>
       <h2>Earlier Experience</h2>
+
+      <div>
+        <h3>Restoration Technician, True West Motorworks</h3>
+        <p><small>September 2025 – April 2026</small></p>
+        <div>
+          Diagnostics, engine repair and spot welding on 10+ air-cooled VWs; about 100 faults diagnosed.
+        </div>
+      </div>
 
       <div>
         <h3>Transfer Research Experience (T-REX), UC San Diego</h3>
@@ -79,54 +154,19 @@
           Paired with faculty mentor; studied optimization techniques in modern machine learning. Presented research poster.
         </div>
       </div>
-
-      <div>
-        <h3>Restoration Technician, True West Motorworks</h3>
-        <p><small>September 2025 – April 2026</small></p>
-        <div>
-          Diagnostics, engine repair, and spot welding on neglected vehicles, primarily air-cooled VWs.
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2>Education</h2>
-
-      <div>
-        <h3>University of California, San Diego</h3>
-        <p><small>September 2025 – present &middot; B.S. Mathematics-Computer Science, expected June 2027</small></p>
-        <div>
-          James R. Bunch Mathematics Endowed Scholar (2026–27) &middot; Provost Honors (Fall 2025) &middot; IEEE-Eta Kappa Nu, Kappa Psi chapter<br />
-          Coursework: abstract algebra, combinatorics, extremal graph theory, optimization, systems programming in C.
-        </div>
-      </div>
-
-      <div>
-        <h3>Santa Monica College</h3>
-        <p><small>February 2023 – June 2025</small></p>
-        <div>
-          Computer Science &middot; 3.9 GPA &middot; Scholars Program &middot; Dean's List
-        </div>
-      </div>
     </section>
 
     <section>
       <h2>Technical Skills</h2>
 
       <div>
-        <strong>Languages:</strong> Python &middot; TypeScript &middot; JavaScript &middot; SQL &middot; Bash &middot; Rust &middot; Go &middot; PowerShell &middot; C/C++
+        <strong>Software:</strong> Python &middot; TypeScript &middot; Bash &middot; Rust &middot; Go &middot; SQL &middot; C and C++ (coursework and kernel work) &middot; PostgreSQL &middot; SQLite &middot; ffmpeg &middot; automated testing (pytest, vitest) &middot; Git &middot; QEMU
       </div>
       <div>
-        <strong>Infrastructure and security:</strong> Cloudflare Workers, Pages, KV, Durable Objects &middot; PostgreSQL &middot; SQLite &middot; Linux (Arch, systemd) &middot; Docker and rootless podman &middot; Keycloak / OIDC &middot; OpenBao &middot; Nebula, NetBird, Tailscale &middot; hash chains, Merkle trees, RFC 6962, Ed25519, RFC 8785 JCS
+        <strong>Systems:</strong> Linux (Arch, Ubuntu, systemd) &middot; Docker and rootless podman &middot; Raspberry Pi &middot; Cloudflare Workers &middot; mesh networking (Nebula, Tailscale) &middot; hash chains, Merkle trees, Ed25519 signatures
       </div>
       <div>
-        <strong>Frontend:</strong> React &middot; HTML / CSS
-      </div>
-      <div>
-        <strong>AI / LLM:</strong> LLM evaluation and benchmark design &middot; rubric and LLM-judge gates &middot; pairwise preference (Bradley-Terry) &middot; agentic coding tools (Claude Code, Codex) &middot; MCP servers &middot; llama.cpp local inference
-      </div>
-      <div>
-        <strong>Domain knowledge:</strong> EU AI Act (Articles 12, 19, 26) &middot; Federal Rule of Evidence 707 &middot; tamper-evident logging &middot; transparency logs &middot; compliance infrastructure
+        <strong>Flight and hardware:</strong> FPV multirotor piloting and builds &middot; Betaflight &middot; BLHeli &middot; OpenTX &middot; PID and filter tuning &middot; failsafe configuration &middot; Blackbox log analysis &middot; mechanical diagnostics &middot; spot welding
       </div>
     </section>
 
