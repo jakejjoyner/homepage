@@ -3,7 +3,7 @@
 import json
 from pathlib import Path
 
-P = Path("/home/jjoyner/homepage/portfolio")
+P = Path(__file__).resolve().parent
 data = json.loads((P / "projects.json").read_text())
 
 lines = ["# Jake Joyner — Projects", ""]

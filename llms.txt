@@ -1,10 +1,10 @@
 # Jake Joyner
 
-> Student at UC San Diego studying mathematics and computer science. Building AILedger, tamper-evident audit infrastructure for AI inference.
+> Student at UC San Diego studying mathematics and computer science. Built AILedger, an open-source tamper-evident audit log for AI inference.
 
 Jake Joyner is a student at UC San Diego studying mathematics and computer science. Projects:
 
-- **AILedger** (pre-revenue, alpha) — drop-in proxy that gives AI inference a tamper-evident, hash-chained audit record (any later change is detectable). EU AI Act Article 12. GDPR-clean by design (SHA-256 fingerprints only, no raw prompts/outputs stored). https://ailedger.dev / https://github.com/ailedger-dev/ailedger
+- **AILedger** (2026, wound down December 2026, open source) — drop-in proxy that gives AI inference a tamper-evident, hash-chained audit record (any later change is detectable). EU AI Act Article 12. GDPR-clean by design (SHA-256 fingerprints only, no raw prompts/outputs stored). https://ailedger.dev / https://github.com/ailedger-dev/ailedger
 - Other projects in `/portfolio/` — see `/portfolio/llms.txt` for the machine-readable index.
 
 ## Site map
