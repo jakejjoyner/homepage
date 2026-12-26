@@ -1,7 +1,7 @@
 - **Date:** 2026-05-27
 - **Author:** Jake Joyner, AILedger, PBC
 - **Companion piece:** Essay "AI governance is repeating accounting's biggest mistake" at [jakejoyner.com/blog/ai-governance-accounting-mistake/](https://jakejoyner.com/blog/ai-governance-accounting-mistake/)
-- **Contact:** [help@ailedger.dev](mailto:help@ailedger.dev)
+- **Contact:** [jake@jakejoyner.com](mailto:jake@jakejoyner.com)
 
 ---
 
@@ -153,7 +153,7 @@ This is not a claim that any named individual is acting in bad faith. It is a st
 - Quoted material is reproduced for purposes of comment, criticism, and reporting on matters of public concern.
 - Findings reflect the state of the named platforms and their public marketing as of the date above. Specific features and language may change. If you are reading this document at a later date and the linked URLs return different content, the document should be considered as evidence of what those URLs displayed on the publication date.
 - This document is not legal advice and does not constitute a legal opinion about the named companies or individuals.
-- Corrections, additions, or disputes from the named companies will be considered in good faith. Contact: [help@ailedger.dev](mailto:help@ailedger.dev).
+- Corrections, additions, or disputes from the named companies will be considered in good faith. Contact: [jake@jakejoyner.com](mailto:jake@jakejoyner.com).
 
 ---
 
@@ -169,4 +169,4 @@ This is not a claim that any named individual is acting in bad faith. It is a st
 
 Last updated: 2026-05-27 by Jake Joyner, AILedger, PBC.
 
-If the named platforms substantively change the patterns documented above, this document will be updated. Corrections welcome at [help@ailedger.dev](mailto:help@ailedger.dev).
+If the named platforms substantively change the patterns documented above, this document will be updated. Corrections welcome at [jake@jakejoyner.com](mailto:jake@jakejoyner.com).

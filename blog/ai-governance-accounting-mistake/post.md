@@ -81,16 +81,16 @@ To any founder building in this category who wants to incorporate as a PBC with 
 
 To any engineer who has been asked to build the suppression features and wants out: the open-source Detection layer is at [github.com/ailedger-dev/ailedger-detection](https://github.com/ailedger-dev/ailedger-detection). The detection primitives are Apache 2.0, anchored to published standards, and do not have configurable thresholds for that reason. You can use them. You can copy them. You can decide whether this is the kind of work you want to be doing instead.
 
-For any of the above, reach me at [help@ailedger.dev](mailto:help@ailedger.dev).
+For any of the above, reach me at [jake@jakejoyner.com](mailto:jake@jakejoyner.com).
 
 ---
 
 This is not ok. We can do better than this. The danger is not that the AI governance category will collapse like Arthur Andersen did. The danger is that it will succeed, and the people it claims to serve will be harmed anyway.
 
-If you read this and felt something at the end, that feeling is correct. Act on it. If you want to help build it, I am hiring. Early equity. Serious inquiries only: [careers@ailedger.dev](mailto:careers@ailedger.dev).
+If you read this and felt something at the end, that feeling is correct. Act on it.
 
 ---
 
-*Jake Joyner is the founder of AILedger, PBC. Contact: [help@ailedger.dev](mailto:help@ailedger.dev). The Charter referenced above is published at [ailedger.dev/charter](https://ailedger.dev/charter). The open-source Detection layer is at [github.com/ailedger-dev/ailedger-detection](https://github.com/ailedger-dev/ailedger-detection).*
+*Jake Joyner is the founder of AILedger, PBC. Contact: [jake@jakejoyner.com](mailto:jake@jakejoyner.com). The Charter referenced above is published at [ailedger.dev/charter](https://ailedger.dev/charter). The open-source Detection layer is at [github.com/ailedger-dev/ailedger-detection](https://github.com/ailedger-dev/ailedger-detection).*
 
-*This essay is opinion and commentary on a matter of public concern. Factual claims about named companies are sourced to those companies' own public marketing and press releases, documented separately in [a sourced vendor assessment](vendor-assessment/). Good-faith corrections of any factual error are welcomed at [help@ailedger.dev](mailto:help@ailedger.dev).*
+*This essay is opinion and commentary on a matter of public concern. Factual claims about named companies are sourced to those companies' own public marketing and press releases, documented separately in [a sourced vendor assessment](vendor-assessment/). Good-faith corrections of any factual error are welcomed at [jake@jakejoyner.com](mailto:jake@jakejoyner.com).*
